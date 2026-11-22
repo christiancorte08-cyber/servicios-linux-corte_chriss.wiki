@@ -36,7 +36,8 @@ sudo mkdir -p /root/respaldo_interciclo
 * **Evidencias funcionales:**
   * Identificación del prompt `chrisspatoby2008@srv-corte` y salida de `ip -4 addr show` mostrando `192.168.100.132`.
   * Resultado exitoso de `ping -c 10 8.8.8.8` con `0% packet loss`.
-  * *(Pega aquí tu captura de `hostnamectl`, `ip -4 addr show` y `ping -c 10 8.8.8.8`)*
+  
+![Evidencia Entorno Base](https://githubusercontent.com)
 * **Incidente encontrado y solución aplicada:**
   * **Incidente:** El adaptador de red en modo NAT impedía que el equipo anfitrión Windows se comunicara directamente con la máquina virtual.
   * **Solución:** Se cambió el adaptador de red de la VM a **Adaptador Puente (Bridged)**, obteniendo una IP dentro de la red local (`192.168.100.132`) con acceso tanto al host Windows como a Internet.
