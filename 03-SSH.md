@@ -47,7 +47,7 @@ sudo firewall-cmd --reload
 ssh -p 2222 chrisspatoby2008@ssh.corte.lab
 ```
 
-![Evidencia Acceso SSH](https://github.com)
+![Evidencia Acceso SSH](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/16parteinterciclo.png)
 
 
 * **Incidente encontrado y solución aplicada:**
