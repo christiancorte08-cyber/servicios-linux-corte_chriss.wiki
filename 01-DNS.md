@@ -75,7 +75,7 @@ nslookup web.corte.lab
 nslookup ssh.corte.lab
 ```
 
-![Evidencia Servicio DNS](https://github.com)
+![Evidencia Servicio DNS](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/8parteinterciclo.png)
 
 * **Incidente encontrado y solución aplicada:**
   * **Incidente:** Al ejecutar `ipconfig /flushdns` en Windows se recibió el error *"La operación solicitada requiere elevación"*, y Windows seguía usando caché antigua.
