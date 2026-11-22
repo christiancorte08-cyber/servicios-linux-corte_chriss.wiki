@@ -20,7 +20,7 @@ sudo systemctl enable --now httpd
 ```
 
 2. **Despliegue de página de prueba institucional (`/var/www/html/index.html`):**
-Se mantuvo la estructura visual de prueba de Apache en CentOS Stream 10 incorporando el logo local de la Universidad de Cuenca (`ucuenca.png`) y los datos de identificación del estudiante (`Christian Fabian Corte Tepan` - `chrisspatoby2008`).
+Mantuve la estructura visual de prueba de Apache en CentOS Stream 10 he incorpore el logo de la Ucuenca Tec y mis datos como estudiante (`Christian Fabian Corte Tepan` - `chrisspatoby2008`).
 
 ## 03 Aseguramiento seguridad SELinux/Firewall
 * **Reglas de Firewall (`firewalld`):**
@@ -28,7 +28,7 @@ Se mantuvo la estructura visual de prueba de Apache en CentOS Stream 10 incorpor
 sudo firewall-cmd --add-service=http --permanent
 sudo firewall-cmd --reload
 ```
-* **SELinux:** Se restauró el contexto `httpd_sys_content_t` en los archivos alojados dentro de `/var/www/html/` para permitir su lectura por Apache:
+* **SELinux:** Restaure el contexto `httpd_sys_content_t` en los archivos alojados dentro de `/var/www/html/` para permitir la lectura de Apache:
 ```bash
 sudo chmod 644 /var/www/html/index.html /var/www/html/ucuenca.png
 sudo restorecon -Rv /var/www/html/
