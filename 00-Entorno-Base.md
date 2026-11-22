@@ -1,18 +1,18 @@
 # 00 - Entorno Base, Conectividad y Gestión de Respaldos
 
 ## 01 Arquitectura y Requisitos
-* **Rol del componente:** Servidor base sobre CentOS Stream 10 encargado de alojar los servicios de red (DNS, HTTP y SSH) con conectividad hacia Internet y gestión centralizada de respaldos.
-* **Hostname asignado:** `srv-corte`
+* **Rol del componente:** El servidor base sobre CentOS Stream 10 el cual se encarga de alojar los servicios(DNS, HTTP y SSH) con conectividad a Internet y gestionar respaldos.
+* **Hostname asignado:** `serv-corte`
 * **Usuario administrador:** `chrisspatoby2008`
 * **Direccionamiento IP:** `192.168.100.132` (Adaptador Puente / Bridged)
 * **Puertos utilizados:** ICMP (pruebas de conectividad)
-* **Paquetes instalados:** `iproute`, `iputils`, `systemd` (base del sistema)
+* **Paquetes instalados:** `iproute`, `iputils`, `systemd` (bases del sistema)
 * **Rutas de archivos de configuración y respaldos:**
   * Configuración de red y hostname: `/etc/hostname`
   * Directorio centralizado de respaldos: `/root/respaldo_interciclo/`
 
-## 02 Despliegue y Configuración
-Se configuró el hostname personalizado del servidor, se verificó el direccionamiento IPv4 asignado, se comprobó la salida a Internet mediante el envío de 10 paquetes ICMP y se creó el directorio de respaldos previos:
+## 02 Despliegue y Configuraciones del sistema
+Configure el hostname personalizado del servidor,Y verifique el direccionamiento IPv4 asignado, comprobe la salida a Internet mediante el envío de 10 paquetes ICMP y cree el directorio de respaldos previos:
 
 ```bash
 # Configuración de hostname personalizado
@@ -38,6 +38,6 @@ sudo mkdir -p /root/respaldo_interciclo
   * Resultado exitoso de `ping -c 10 8.8.8.8` con `0% packet loss`.
   
 ![Evidencia Entorno Base](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/1parteinterciclo.png)
-* **Incidente encontrado y solución aplicada:**
+* **Incidente encontrado y solución que aplique:**
   * **Incidente:** El adaptador de red en modo NAT impedía que el equipo anfitrión Windows se comunicara directamente con la máquina virtual.
   * **Solución:** Se cambió el adaptador de red de la VM a **Adaptador Puente (Bridged)**, obteniendo una IP dentro de la red local (`192.168.100.132`) con acceso tanto al host Windows como a Internet.
