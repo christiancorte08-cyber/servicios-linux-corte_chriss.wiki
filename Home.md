@@ -2,7 +2,7 @@
 
 * **Estudiante:** Christian Fabian Corte Tepan
 * **Modalidad:** Individual
-* **Hostname del Servidor:** `srv-corte` (`192.168.100.132`)
+* **Hostname del Servidor:** `serv-corte` (`192.168.100.132`)
 * **Dominio Local:** `corte.lab`
 
 ## Índice de Documentación Técnica
