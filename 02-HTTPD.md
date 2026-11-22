@@ -40,7 +40,7 @@ ls -Z /var/www/html/
   * Carga exitosa de `http://corte.lab` desde el navegador Microsoft Edge en Windows mostrando el encabezado de prueba de Apache, los datos del estudiante y el logo institucional.
 
 
-![Evidencia Servidor Web](https://github.com)
+![Evidencia Servidor Web](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/13parteinterciclo.png)
 
 * **Incidente encontrado y solución aplicada:**
   * **Incidente:** Al probar el dominio en el navegador Opera no cargaba `http://corte.lab`, mientras que en Microsoft Edge sí funcionaba.
