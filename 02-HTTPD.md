@@ -1,7 +1,7 @@
 # 02 - Servidor Web (httpd / Apache)
 
 ## 01 Arquitectura y requisitos
-* **Rol del servicio:** Servidor web HTTP encargado de publicar la página de prueba personalizada de Apache con identificación del estudiante y logo institucional, accesible vía dominio `web.corte.lab`.
+* **Rol del servicio:** Servidor web HTTP se encarga de publicar la página de prueba que personalice en Apache con mi identificación como estudiante y el logo de la Ucuencatec, ademas de hacerlo accesible mediante la vía del dominio `web.corte.lab`.
 * **Hostname asignado:** `srv-corte`
 * **Direccionamiento IP:** `192.168.100.132`
 * **Puertos utilizados:** `80/TCP` (HTTP)
@@ -37,11 +37,11 @@ ls -Z /var/www/html/
 
 ## 04 Pruebas de aceptación y troubleshooting
 * **Evidencias funcionales:**
-  * Carga exitosa de `http://corte.lab` desde el navegador Microsoft Edge en Windows mostrando el encabezado de prueba de Apache, los datos del estudiante y el logo institucional.
+  * La carga exitosa de `http://corte.lab` desde el navegador Microsoft Edge en Windows mostrando el encabezado de prueba de Apache, mis datos como estudiante y el logo de la Ucuenca tec.
 
 
 ![Evidencia Servidor Web](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/13parteinterciclo.png)
 
-* **Incidente encontrado y solución aplicada:**
+* **Incidente encontrado y solución que aplique:**
   * **Incidente:** Al probar el dominio en el navegador Opera no cargaba `http://corte.lab`, mientras que en Microsoft Edge sí funcionaba.
-  * **Solución:** Opera tenía habilitado **DNS sobre HTTPS (DoH)**, omitiendo el servidor DNS local configurado en Windows. Se desactivó DNS sobre HTTPS en Opera y se validó el acceso mediante el DNS local `192.168.100.132`.
+  * **Solución:** Opera tenía habilitado **DNS sobre HTTPS (DoH)**, omitiendo el servidor DNS local configurado en Windows. Se desactivó DNS sobre HTTPS en Opera GX y se validó el acceso mediante el DNS local `192.168.100.132`.
