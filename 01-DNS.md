@@ -1,6 +1,6 @@
 # 01 - Servicio DNS (named / BIND)
 
-## 01 Arquitectura y Requisitos
+## 01 Arquitectura y requisitos
 * **Rol del servicio:** Hacer visible y legible el dominio creado(zona directa) para el dominio interno `corte.lab`.
 * **Hostname asignado:** `serv-corte`
 * **Direccionamiento IP:** `192.168.100.132`
