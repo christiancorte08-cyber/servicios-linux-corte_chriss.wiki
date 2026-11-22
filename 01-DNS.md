@@ -78,5 +78,5 @@ nslookup ssh.corte.lab
 ![Evidencia servicio DNS](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/8parteinterciclo.png)
 
 * **Incidente encontrado y solución que aplique:**
-  * **Incidente:** Al ejecutar `ipconfig /flushdns` en Windows se recibió el error *"La operación solicitada requiere elevación"*, y mi Windows seguía usando caché antigua.
+  * **Incidente:** Al ejecutar `ipconfig /flushdns` en Windows recibi el error *"La operación solicitada requiere elevación"*, y mi Windows seguía usando la caché antigua.
   * **Solución:** Ejecute el Símbolo del sistema (CMD) en modo **Administrador** y se asignó `192.168.100.132` como DNS preferido en el adaptador activo de mi red de internet(`Wi-Fi 2`).
