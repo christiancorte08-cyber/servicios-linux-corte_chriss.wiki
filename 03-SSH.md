@@ -46,7 +46,10 @@ sudo firewall-cmd --reload
 ```cmd
 ssh -p 2222 chrisspatoby2008@ssh.corte.lab
 ```
-  * *(Pega aquí tu captura de CMD conectándose por SSH y mostrando el prompt `chrisspatoby2008@srv-corte`)*
+
+![Evidencia Acceso SSH](https://github.com)
+
+
 * **Incidente encontrado y solución aplicada:**
   * **Incidente:** Al intentar conectar desde Windows con `ssh -p 2222 chrisspatoby2008@ssh.corte.lab`, la terminal devolvió `Connection refused` porque `sshd` aún no escuchaba en el puerto `2222` / SELinux bloqueaba el enlace al nuevo puerto.
   * **Solución:** Se registró el puerto `2222/tcp` bajo el tipo `ssh_port_t` en SELinux con `semanage port`, se habilitó en `firewalld` y se reinició `sshd`.
