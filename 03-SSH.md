@@ -1,7 +1,7 @@
 # 03 - Acceso remoto SSH atraves de un puerto personalizado
 
 ## 01 Arquitectura y requisitos
-* **Rol del servicio:** Servicio para la administración remota cifrada mediante el protocolo SSH que operando en un puerto personalizado (`2222/TCP`) y es accesible mediante el nombre del dominio `ssh.corte.lab`.
+* **Rol del servicio:** Servicio para la administración remota cifrada mediante el protocolo SSH que opera en el puerto personalizado (`2222/TCP`) y es accesible mediante el nombre del dominio `ssh.corte.lab`.
 * **Hostname asignado:** `serv-corte`
 * **Direccionamiento IP:** `192.168.100.132`
 * **Puertos utilizados:** `2222/TCP` (SSH personalizado)
@@ -10,7 +10,7 @@
   * Configuración principal: `/etc/ssh/sshd_config`
   * Respaldo previo: `/root/respaldo_interciclo/sshd_config.<fecha_hora>`
 
-## 02 Despliegue y Configuraciones
+## 02 Despliegue y configuraciones
 1. **Respaldo previo obligatorio:**
 ```bash
 sudo cp -p /etc/ssh/sshd_config /root/respaldo_interciclo/sshd_config.\$(date +%F_%H%M%S)
