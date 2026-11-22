@@ -1,4 +1,4 @@
-# 02 - Servidor Web (httpd / Apache)
+# 02 - Servidor web (httpd / Apache)
 
 ## 01 Arquitectura y requisitos
 * **Rol del servicio:** Servidor web HTTP se encarga de publicar la página de prueba que personalice en Apache con mi identificación como estudiante y el logo de la Ucuencatec, ademas de hacerlo accesible mediante la vía del dominio `web.corte.lab`.
