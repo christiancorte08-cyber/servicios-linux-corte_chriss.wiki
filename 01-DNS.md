@@ -67,7 +67,7 @@ sudo firewall-cmd --reload
 ```
 * **SELinux:** Mantuve el contexto `named_zone_t` en `/var/named/fwd.corte.lab.db` y la propiedad `root:named` para permitir la lectura de forma segura por el demonio `named` sin deshabilitar el SELinux.
 
-## 04 Pruebas de Aceptación y Troubleshooting
+## 04 Pruebas de aceptación y troubleshooting
 * **Evidencias funcionales desde cliente Windows:**
 ```cmd
 ipconfig /flushdns
@@ -75,7 +75,7 @@ nslookup web.corte.lab
 nslookup ssh.corte.lab
 ```
 
-![Evidencia Servicio DNS](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/8parteinterciclo.png)
+![Evidencia servicio DNS](https://github.com/christiancorte08-cyber/servicios-linux-corte_chriss/blob/main/img/8parteinterciclo.png)
 
 * **Incidente encontrado y solución que aplique:**
   * **Incidente:** Al ejecutar `ipconfig /flushdns` en Windows se recibió el error *"La operación solicitada requiere elevación"*, y mi Windows seguía usando caché antigua.
