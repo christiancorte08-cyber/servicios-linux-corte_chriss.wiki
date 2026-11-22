@@ -1,4 +1,4 @@
-# Infraestructura Integrada de Servicios de Red en CentOS Stream 10
+# Infraestructura Integrada de Servicios en CentOS Stream 10
 
 * **Estudiante:** Christian Fabian Corte Tepan
 * **Modalidad:** Individual
