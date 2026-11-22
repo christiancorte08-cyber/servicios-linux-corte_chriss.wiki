@@ -11,7 +11,7 @@
   * Archivo de zona directa: `/var/named/fwd.corte.lab.db`
   * Respaldo previo: `/root/respaldo_interciclo/named.conf.<fecha_hora>`
 
-## 02 Despliegue y Configuraciones
+## 02 Despliegue y configuraciones
 1. **Instalación y respaldo previo:**
 ```bash
 sudo dnf install -y bind bind-utils
@@ -59,7 +59,7 @@ sudo named-checkzone corte.lab /var/named/fwd.corte.lab.db
 sudo systemctl enable --now named
 ```
 
-## 03 Aseguramiento Seguridad SELinux/Firewall
+## 03 Aseguramiento seguridad SELinux/Firewall
 * **Reglas de Firewall (`firewalld`):**
 ```bash
 sudo firewall-cmd --add-service=dns --permanent
