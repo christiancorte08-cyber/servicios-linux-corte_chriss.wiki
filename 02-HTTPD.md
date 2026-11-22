@@ -1,6 +1,6 @@
 # 02 - Servidor Web (httpd / Apache)
 
-## 01 Arquitectura y Requisitos
+## 01 Arquitectura y requisitos
 * **Rol del servicio:** Servidor web HTTP encargado de publicar la página de prueba personalizada de Apache con identificación del estudiante y logo institucional, accesible vía dominio `web.corte.lab`.
 * **Hostname asignado:** `srv-corte`
 * **Direccionamiento IP:** `192.168.100.132`
@@ -11,7 +11,7 @@
   * DocumentRoot / Página web: `/var/www/html/index.html` y `/var/www/html/ucuenca.png`
   * Respaldos previos: `/root/respaldo_interciclo/`
 
-## 02 Despliegue y Configuración
+## 02 Despliegue y configuración
 1. **Instalación, respaldo y arranque del servicio:**
 ```bash
 sudo dnf install -y httpd
@@ -22,7 +22,7 @@ sudo systemctl enable --now httpd
 2. **Despliegue de página de prueba institucional (`/var/www/html/index.html`):**
 Se mantuvo la estructura visual de prueba de Apache en CentOS Stream 10 incorporando el logo local de la Universidad de Cuenca (`ucuenca.png`) y los datos de identificación del estudiante (`Christian Fabian Corte Tepan` - `chrisspatoby2008`).
 
-## 03 Aseguramiento Seguridad SELinux/Firewall
+## 03 Aseguramiento seguridad SELinux/Firewall
 * **Reglas de Firewall (`firewalld`):**
 ```bash
 sudo firewall-cmd --add-service=http --permanent
@@ -35,7 +35,7 @@ sudo restorecon -Rv /var/www/html/
 ls -Z /var/www/html/
 ```
 
-## 04 Pruebas de Aceptación y Troubleshooting
+## 04 Pruebas de aceptación y troubleshooting
 * **Evidencias funcionales:**
   * Carga exitosa de `http://corte.lab` desde el navegador Microsoft Edge en Windows mostrando el encabezado de prueba de Apache, los datos del estudiante y el logo institucional.
 
