@@ -74,7 +74,9 @@ ipconfig /flushdns
 nslookup web.corte.lab
 nslookup ssh.corte.lab
 ```
-  * *(Pega aquí tu captura de CMD mostrando `nslookup web.corte.lab` resolviendo a `192.168.100.132`)*
+
+![Evidencia Servicio DNS](https://github.com)
+
 * **Incidente encontrado y solución aplicada:**
   * **Incidente:** Al ejecutar `ipconfig /flushdns` en Windows se recibió el error *"La operación solicitada requiere elevación"*, y Windows seguía usando caché antigua.
   * **Solución:** Se ejecutó el Símbolo del sistema (CMD) en modo **Administrador** y se asignó `192.168.100.132` como DNS preferido en el adaptador activo (`Wi-Fi 2`).
