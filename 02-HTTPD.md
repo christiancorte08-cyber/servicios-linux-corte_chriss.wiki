@@ -38,7 +38,10 @@ ls -Z /var/www/html/
 ## 04 Pruebas de Aceptación y Troubleshooting
 * **Evidencias funcionales:**
   * Carga exitosa de `http://corte.lab` desde el navegador Microsoft Edge en Windows mostrando el encabezado de prueba de Apache, los datos del estudiante y el logo institucional.
-  * *(Pega aquí la captura de tu navegador mostrando `http://corte.lab`)*
+
+
+![Evidencia Servidor Web](https://github.com)
+
 * **Incidente encontrado y solución aplicada:**
   * **Incidente:** Al probar el dominio en el navegador Opera no cargaba `http://corte.lab`, mientras que en Microsoft Edge sí funcionaba.
   * **Solución:** Opera tenía habilitado **DNS sobre HTTPS (DoH)**, omitiendo el servidor DNS local configurado en Windows. Se desactivó DNS sobre HTTPS en Opera y se validó el acceso mediante el DNS local `192.168.100.132`.
