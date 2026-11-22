@@ -65,7 +65,7 @@ sudo systemctl enable --now named
 sudo firewall-cmd --add-service=dns --permanent
 sudo firewall-cmd --reload
 ```
-* **SELinux:** Mantuve el contexto `named_zone_t` en `/var/named/fwd.corte.lab.db` y la propiedad `root:named` para permitir la lectura de forma segura por el demonio `named` sin deshabilitar SELinux.
+* **SELinux:** Mantuve el contexto `named_zone_t` en `/var/named/fwd.corte.lab.db` y la propiedad `root:named` para permitir la lectura de forma segura por el demonio `named` sin deshabilitar el SELinux.
 
 ## 04 Pruebas de Aceptación y Troubleshooting
 * **Evidencias funcionales desde cliente Windows:**
